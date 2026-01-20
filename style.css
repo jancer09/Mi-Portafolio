@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial,  sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: #222
+    
+}
+
+/* ============================= */
+/* MENU O HEADER */
+/* ============================= */
+section {
+    scroll-margin-top: 100px;
+}
+
+nav {                           /*Estilo general del nav*/
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+nav ul {                        /*Quitar estilos feos del ul*/
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {                        /*estilo de los links*/
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+nav a:hover {                   /*fancy hover*/
+  color: black;
+}
+
+
+
+/* ============================= */
+/* SECCIÓN INICIO */
+/* ============================= */
+#inicio {
+min-height:10vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 80px 20px;
+ margin-bottom: 30px;
+}
+
+/* Diseños de los <a> de inicio */
+#inicio a {
+  display: inline-block;
+  padding: 12px 20px;
+  margin: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+  #inicio a:first-child { 
+  background-color: #111;
+  color: white;
+  }
+
+  #inicio a:not(:first-child) {
+  background-color: transparent;
+  color: #111;
+  border: 1px solid #ccc;
+}
+
+#inicio a:hover {                  /* HOVER ..cuando pasa el mouse*/
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+#inicio a:first-child:hover {     /* HOVER ..cuando pasa el mouse BOTON PRINCIPAL*/
+  background-color: #000;
+}
+
+#inicio img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 30px;
+}
+
+p {
+    margin-bottom: 30px;
+
+}
+
+
+/* ============================= */
+/* SECCIÓN SOBRE MI */
+/* ============================= */
+main{
+    padding: 60px 20px;
+}
+
+#sobre-mi {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#sobre-mi h2{
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#sobre-mi > p {
+   max-width: 600px;
+   margin: 0 auto;
+   text-align: center;
+   line-height: 1.6;
+    margin-bottom: 40px;
+
+}
+
+#sobre-mi > div{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+#sobre-mi > div > div {
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+
+}
+
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+  
+}
+
+#sobre-mi h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+#sobre-mi div p {
+  font-size: 14px;
+  color: #555;
+}
+
+
+/* ============================= */
+/* SECCIÓN EXPERIENCIA & EDUCACIÓN */
+/* ============================= */
+
+
+
+
+section#experiencia {
+  padding: 60px 20px;        /* Espacio interno arriba/abajo y lados */
+  max-width: 1000px;         /* Ancho máximo del contenido */
+  margin: 0 auto;            /* Centra la sección en la página */
+}
+
+/* Título principal */
+section#experiencia h2 {
+  text-align: center;        /* Centra el texto */
+  font-size: 32px;           /* Tamaño grande */
+  margin-bottom: 40px;       /* Espacio debajo */
+}
+
+/* Contenedores de Experiencia y Educación */
+section#experiencia > div {
+  margin-bottom: 40px;       /* Espacio entre bloques */
+}
+
+/* Subtítulos */
+section#experiencia h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Cada tarjeta (trabajo / estudio) */
+section#experiencia article {
+  border: 1px solid #ddd;    /* Borde suave */
+  border-radius: 12px;       /* Esquinas redondeadas */
+  padding: 20px;             /* Espacio interno */
+  margin-bottom: 20px;       /* Separación entre tarjetas */
+  background-color: #fff;    /* Fondo blanco */
+}
+
+/* Título del puesto */
+section#experiencia h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Nombre de empresa o institución */
+section#experiencia article p:first-of-type {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+/* Fechas */
+section#experiencia span {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Descripción */
+section#experiencia article p {
+  margin-top: 10px;
+  line-height: 1.5;          /* Espacio entre líneas */
+}
+
+
